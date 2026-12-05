@@ -9,7 +9,6 @@ A set of four university-course assignments in which we implemented classic **di
 ![Pillow](https://img.shields.io/badge/Pillow-image%20I%2FO-orange)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-Image Processing course
 Built as a two-person project (see [Team and contributions](#team-and-contributions)) between October 2024 and January 2025, with 87 commits.
 
 ---
