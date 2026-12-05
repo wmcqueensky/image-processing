@@ -9,7 +9,7 @@ A set of four university-course assignments in which we implemented classic **di
 ![Pillow](https://img.shields.io/badge/Pillow-image%20I%2FO-orange)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-<!-- TODO: add the course name and semester, e.g. "Image Processing course, Lodz University of Technology, Oct 2024 to Jan 2025" -->
+Image Processing course
 Built as a two-person project (see [Team and contributions](#team-and-contributions)) between October 2024 and January 2025, with 87 commits.
 
 ---
@@ -237,8 +237,6 @@ image-processing/
 ## Team and contributions
 
 This was a pair project with [@TymPiwowar](https://github.com/TymPiwowar). We both worked on every task and reviewed each other's code. The table shows who wrote the bulk of each module, based on `git blame`.
-
-<!-- TODO: adjust this table if it does not match your recollection -->
 
 | Module | Primary author |
 |---|---|
